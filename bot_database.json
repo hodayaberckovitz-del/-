@@ -1,0 +1,151 @@
+{
+  "jobs": [
+    {
+      "id": "JOB001",
+      "title": "בניית אתר תדמית",
+      "client": "חברת אלפא בע\"מ",
+      "description": "עיצוב ופיתוח אתר תדמית רספונסיבי",
+      "budget": 15000,
+      "status": "open",
+      "category": "web",
+      "location": "תל אביב",
+      "postedDate": "2026-01-15",
+      "deadline": "2026-03-01"
+    },
+    {
+      "id": "JOB002",
+      "title": "פיתוח אפליקציית מובייל",
+      "client": "סטארטאפ ביתא",
+      "description": "אפליקציה ל-iOS ו-Android לניהול משימות",
+      "budget": 45000,
+      "status": "in_progress",
+      "category": "mobile",
+      "location": "ירושלים",
+      "postedDate": "2026-01-20",
+      "deadline": "2026-04-15"
+    },
+    {
+      "id": "JOB003",
+      "title": "עיצוב לוגו ומיתוג",
+      "client": "מסעדת גמא",
+      "description": "עיצוב לוגו, כרטיס ביקור ותפריט",
+      "budget": 5000,
+      "status": "open",
+      "category": "design",
+      "location": "חיפה",
+      "postedDate": "2026-02-01",
+      "deadline": "2026-02-28"
+    },
+    {
+      "id": "JOB004",
+      "title": "ניהול קמפיין דיגיטלי",
+      "client": "חנות דלתא",
+      "description": "ניהול קמפיינים בגוגל ופייסבוק למשך 3 חודשים",
+      "budget": 12000,
+      "status": "open",
+      "category": "marketing",
+      "location": "באר שבע",
+      "postedDate": "2026-02-03",
+      "deadline": "2026-05-01"
+    },
+    {
+      "id": "JOB005",
+      "title": "פיתוח מערכת CRM",
+      "client": "חברת אפסילון",
+      "description": "מערכת ניהול לקוחות מותאמת אישית",
+      "budget": 60000,
+      "status": "completed",
+      "category": "web",
+      "location": "תל אביב",
+      "postedDate": "2025-11-01",
+      "deadline": "2026-01-30"
+    }
+  ],
+  "proposals": [
+    {
+      "id": "PROP001",
+      "jobId": "JOB001",
+      "freelancer": "ישראל כהן",
+      "phone": "+972501234567",
+      "amount": 13000,
+      "message": "יש לי ניסיון של 5 שנים בבניית אתרים, אשמח לעבוד על הפרויקט",
+      "status": "pending",
+      "submittedDate": "2026-01-18"
+    },
+    {
+      "id": "PROP002",
+      "jobId": "JOB002",
+      "freelancer": "שרה לוי",
+      "phone": "+972509876543",
+      "amount": 42000,
+      "message": "מפתחת מובייל עם ניסיון ב-React Native",
+      "status": "accepted",
+      "submittedDate": "2026-01-22"
+    },
+    {
+      "id": "PROP003",
+      "jobId": "JOB003",
+      "freelancer": "דוד מזרחי",
+      "phone": "+972521112233",
+      "amount": 4500,
+      "message": "מעצב גרפי עם תיק עבודות עשיר",
+      "status": "pending",
+      "submittedDate": "2026-02-02"
+    }
+  ],
+  "projects": [
+    {
+      "id": "PROJ001",
+      "jobId": "JOB002",
+      "title": "פיתוח אפליקציית מובייל",
+      "freelancer": "שרה לוי",
+      "status": "in_progress",
+      "progress": 35,
+      "startDate": "2026-01-25",
+      "milestones": [
+        { "name": "עיצוב UI/UX", "status": "completed", "dueDate": "2026-02-10" },
+        { "name": "פיתוח Frontend", "status": "in_progress", "dueDate": "2026-03-01" },
+        { "name": "פיתוח Backend", "status": "pending", "dueDate": "2026-03-20" },
+        { "name": "בדיקות ו-QA", "status": "pending", "dueDate": "2026-04-05" },
+        { "name": "השקה", "status": "pending", "dueDate": "2026-04-15" }
+      ]
+    },
+    {
+      "id": "PROJ002",
+      "jobId": "JOB005",
+      "title": "פיתוח מערכת CRM",
+      "freelancer": "משה אברהם",
+      "status": "completed",
+      "progress": 100,
+      "startDate": "2025-11-15",
+      "milestones": [
+        { "name": "אפיון מערכת", "status": "completed", "dueDate": "2025-11-30" },
+        { "name": "פיתוח", "status": "completed", "dueDate": "2025-12-30" },
+        { "name": "בדיקות", "status": "completed", "dueDate": "2026-01-15" },
+        { "name": "השקה", "status": "completed", "dueDate": "2026-01-30" }
+      ]
+    }
+  ],
+  "targets": {
+    "monthly": {
+      "revenue": 50000,
+      "newJobs": 10,
+      "completedProjects": 3,
+      "newProposals": 15
+    },
+    "current": {
+      "revenue": 32000,
+      "newJobs": 5,
+      "completedProjects": 1,
+      "newProposals": 8
+    }
+  },
+  "categories": {
+    "web": "פיתוח אתרים",
+    "mobile": "פיתוח מובייל",
+    "design": "עיצוב גרפי",
+    "marketing": "שיווק דיגיטלי",
+    "consulting": "ייעוץ",
+    "other": "אחר"
+  }
+}
