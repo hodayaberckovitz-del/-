@@ -147,5 +147,57 @@
     "marketing": "שיווק דיגיטלי",
     "consulting": "ייעוץ",
     "other": "אחר"
-  }
+  },
+  "leads": [
+    {
+      "id": "LEAD001",
+      "partnerA": { "name": "יוסי כהן", "phone": "+972501111111", "email": "" },
+      "partnerB": { "name": "רונית כהן", "phone": "+972502222222", "email": "" },
+      "dominantPartner": "A",
+      "decisionMaker": "B",
+      "moneyManager": "A",
+      "stablePartner": "B",
+      "priorities": { "speed": 3, "cleanliness": 5 },
+      "whoLivesInApartment": "שניהם",
+      "finishLevel": "high",
+      "address": {
+        "street": "הרצל",
+        "houseNumber": "15",
+        "entrance": "",
+        "apartment": "4",
+        "city": "תל אביב",
+        "floor": "2"
+      },
+      "contactSource": "whatsapp",
+      "contactTime": "2026-02-01T10:30:00",
+      "invoiceName": "יוסי כהן",
+      "notes": "מעוניינים בשיפוץ מטבח",
+      "status": "new",
+      "proposalSent": false,
+      "proposalDate": null,
+      "followUps": [
+        { "date": "2026-02-03", "note": "שיחת היכרות ראשונה", "done": true }
+      ],
+      "createdAt": "2026-02-01"
+    }
+  ],
+  "workOrders": [
+    {
+      "id": "WO001",
+      "leadId": "LEAD001",
+      "jobId": "JOB001",
+      "title": "שיפוץ מטבח - כהן",
+      "description": "פירוק מטבח ישן, אינסטלציה, חשמל, התקנת מטבח חדש",
+      "assignedTo": "",
+      "status": "pending",
+      "createdAt": "2026-02-01",
+      "items": [
+        { "description": "פירוק מטבח ישן", "done": false },
+        { "description": "עבודות אינסטלציה", "done": false },
+        { "description": "עבודות חשמל", "done": false },
+        { "description": "התקנת מטבח חדש", "done": false }
+      ]
+    }
+  ],
+  "notifications": []
 }
